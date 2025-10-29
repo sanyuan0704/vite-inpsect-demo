@@ -6,7 +6,7 @@ export default function App() {
       </button>
       <p className="text-[rgb(33,53,71)] font-[system-ui] text-base font-normal">
         Edit{" "}
-        <code className="text-[rgb(33,53,71)] font-mono text-[13px] font-normal">src/App.tsx11122222333</code>
+        <code className="text-[rgb(33,53,71)] font-mono text-[13px] font-normal">src/App.tsx 666</code>
         and save to test HMR
       </p>
     </div>
